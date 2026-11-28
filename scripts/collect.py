@@ -69,7 +69,7 @@ def hl_wallet(user, btc, k):
     spot = {b["coin"]: float(b["total"]) for b in hl({"type": "spotClearinghouseState", "user": user}).get("balances", [])}
     perp = 0.0 if mode in ("unifiedAccount", "portfolioMargin") else float(hl({"type": "clearinghouseState", "user": user})["marginSummary"]["accountValue"])
     bl = hl({"type": "borrowLendUserState", "user": user})
-    print("HL modo:", mode, "| borrowLend:", json.dumps(bl))
+    print("HL modo:", mode, "| spot:", spot, "| perp:", perp, "| borrowLend:", json.dumps(bl))
     names = {t["index"]: t["name"] for t in hl({"type": "spotMeta"})["tokens"]}
     pr = {"USDC": 1.0, "USDT0": k, "UBTC": btc}
     sup, bor = dict.fromkeys(pr, 0.0), dict.fromkeys(pr, 0.0)
@@ -79,7 +79,9 @@ def hl_wallet(user, btc, k):
         sup[n] += float(st["supply"]["value"]); bor[n] += float(st["borrow"]["value"])
     otros = sorted(c for c, v in spot.items() if v and c not in pr)
     if otros: print("AVISO: saldos spot en Hyperliquid sin valorar:", otros)
-    usdc, ub = spot.get("USDC", 0) + spot.get("USDT0", 0) * k, spot.get("UBTC", 0)
+    pm = mode == "portfolioMargin"   # en portfolio margin el spot YA incluye lo suministrado y va neto de deudas: se separa para no contar doble
+    fr = {n: spot.get(n, 0) - ((sup[n] - bor[n]) if pm else 0) for n in pr}
+    usdc, ub = fr["USDC"] + fr["USDT0"] * k, fr["UBTC"]
     col = perp + sum(sup[n] * pr[n] for n in pr); deb = sum(bor[n] * pr[n] for n in pr)
     return {"usdc": usdc, "btc": ub * btc, "colateral": col, "deuda": deb, "neto": usdc + ub * btc + col - deb,
             "usdc_u": usdc + perp + (sup["USDC"] - bor["USDC"]) + (sup["USDT0"] - bor["USDT0"]) * k, "btc_u": ub + sup["UBTC"] - bor["UBTC"],
