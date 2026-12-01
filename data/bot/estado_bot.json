@@ -4,9 +4,9 @@
  "base": "UBTC",
  "start_date": "2026-11-26",
  "last_cycle": {
-  "signal_date": "2026-11-29",
-  "run_utc": "2026-11-30T01:18:41+00:00",
-  "cron_delay_min": 71.7,
+  "signal_date": "2026-11-30",
+  "run_utc": "2026-12-01T01:45:30+00:00",
+  "cron_delay_min": 98.5,
   "n_orders": 2,
   "decisions": {
    "filled": 1,
@@ -17,39 +17,39 @@
   "ok": true
  },
  "balances": {
-  "usdc_free": 86.66664304,
-  "base_free": 0.0020187925,
-  "mid": 60318.0
+  "usdc_free": 42.12639304,
+  "base_free": 0.0027682886,
+  "mid": 59389.5
  },
  "days_since_trade": 0.0,
- "last_trade_utc": "2026-11-29 23:59:59",
- "last_buy_px_src": 59164.22358255241,
+ "last_trade_utc": "2026-11-30 23:59:59",
+ "last_buy_px_src": 60308.92901633055,
  "open_orders": 0,
  "indicators": {
   "RSI-14": {
-   "valor": 29.08066743913632,
+   "valor": 28.265503470618455,
    "estado": "Compra",
    "reglas": "B1,B2"
   },
   "Fear & Greed": {
-   "valor": 11.0,
+   "valor": 19.0,
    "estado": "Compra",
    "reglas": "B1,S1"
   },
   "MVRV": {
-   "valor": 1.120039623801675,
+   "valor": 1.1266823662500598,
    "estado": "Vigilar",
    "reglas": "B3,S3"
   },
   "Cierre / EMA-200W": {
-   "valor": 0.8625253823155936,
+   "valor": 0.8565413619603333,
    "estado": "Compra",
    "reglas": "B4,S4"
   }
  },
  "last_error": null,
  "schema": 1,
- "updated_utc": "2026-11-30T21:31:05+00:00",
- "last_fills_check_utc": "2026-11-30T21:31:05+00:00",
+ "updated_utc": "2026-12-01T01:45:31+00:00",
+ "last_fills_check_utc": "2026-11-30T23:36:34+00:00",
  "last_fills_new": 0
 }
