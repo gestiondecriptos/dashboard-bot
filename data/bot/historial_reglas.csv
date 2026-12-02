@@ -44,3 +44,12 @@ signal_date,rule,side,desc,status,cond_met,fired,dist_pct,detail,decision,reason
 2026-11-30,S1_FNG,SELL,Fear & Greed > 80,no cumplida,False,False,76.25,F&G 19.0 (>80),,,,24,0.0,,,0.02,mainnet,False
 2026-11-30,S3_MVRV,SELL,"MVRV > 2,4",no cumplida,False,False,53.05,MVRV 1.1266823662500598 (>2.4),,,,336,0.0,,,0.02,mainnet,False
 2026-11-30,S4_EMA200W,SELL,precio > 2 × EMA-200W,no cumplida,False,False,57.17,cierre 59538.0 vs 2.0×EMA-200W 139020,,,,336,0.0,,,0.02,mainnet,False
+2026-12-01,B1_RSI+FNG,BUY,RSI < 30 y Fear & Greed < 20,activada,True,True,-4.03,RSI 28.79004140313839 (<30) · F&G 12.0 (<20),filled,,45.0,24,0.0,2026-12-01 23:59:59,59387.0,0.0,mainnet,False
+2026-12-01,B2_RSI,BUY,RSI < 30,no aplica,False,False,-4.03,"RSI 28.79004140313839 (<30, sin B1)",,,,24,0.0,,,0.0,mainnet,False
+2026-12-01,B3_MVRV,BUY,"MVRV < 1,1",vigilar,False,False,2.4,MVRV 1.1263540218247103 (<1.1),,,,240,0.0,,,0.0,mainnet,False
+2026-12-01,B4_EMA200W,BUY,precio < EMA-200W,activada,True,True,-14.2,cierre 59636.3 vs EMA-200W 69509.77809610697,blocked,"cooldown (última 2026-11-28, faltan ~6.0 d)",31.5,240,6.0,2026-11-28 23:59:59,59500.0,0.0,mainnet,False
+2026-12-01,B5_SIN_COMPRAS,BUY,≥ 30 días sin operar y caída diaria ≥ 2 %,no cumplida,False,False,108.45,0.0 d sin operar (≥30) · ret1d 0.17 % (≤-2%),,,,0,0.0,,,0.0,mainnet,False
+2026-12-01,B6_CAIDA_ULT_COMPRA,BUY,≥ 15 días sin operar y precio ≥ 10 % por debajo de la última compra,no cumplida,False,False,100.0,"0.0 d sin operar (≥15) · cierre 59636.3 vs umbral 53,442",,,,0,0.0,,,0.0,mainnet,False
+2026-12-01,S1_FNG,SELL,Fear & Greed > 80,no cumplida,False,False,85.0,F&G 12.0 (>80),,,,24,0.0,,,0.02,mainnet,False
+2026-12-01,S3_MVRV,SELL,"MVRV > 2,4",no cumplida,False,False,53.07,MVRV 1.1263540218247103 (>2.4),,,,336,0.0,,,0.02,mainnet,False
+2026-12-01,S4_EMA200W,SELL,precio > 2 × EMA-200W,no cumplida,False,False,57.1,cierre 59636.3 vs 2.0×EMA-200W 139020,,,,336,0.0,,,0.02,mainnet,False
