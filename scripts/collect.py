@@ -175,12 +175,20 @@ def snapshot():
     w3, w3_arb = H["neto"], A["neto"]                                 # W3 = Hyperliquid + Arbitrum, separadas
     nav = w3 + w3_arb + (w2 or 0)
     sh = fo["participaciones"]
-    if new_ev:                                                        # precio = NAV antes del flujo / participaciones (o precio inicial)
-        px = (nav - sum(e["usdc"] for e in new_ev)) / sh if sh > 0 else fo["precio_inicial"]
+    if new_ev:                                                        # precio = último precio publicado ANTES de cada flujo (último snapshot anterior)
+        px_nav = (nav - sum(e["usdc"] for e in new_ev)) / sh if sh > 0 else fo["precio_inicial"]   # solo si no hay snapshot anterior
+        prev = []
+        if os.path.exists("data/snapshots.csv"):
+            for x in csv.DictReader(open("data/snapshots.csv")):
+                try:
+                    if float(x["share_px"]) > 0: prev.append((dt.datetime.fromisoformat(x["t"]), float(x["share_px"])))
+                except Exception: pass
+        antes = lambda ts: next((p for t, p in reversed(prev) if t <= dt.datetime.fromtimestamp(ts, dt.timezone.utc)), px_nav)
         ensure("data/flujos.csv", FLOW_COLS)
         with open("data/flujos.csv", "a", newline="") as fh:
             w = csv.DictWriter(fh, FLOW_COLS)
             for e in new_ev:
+                px = antes(e["ts"])
                 n = math.floor(e["usdc"] / px + 1e-9) if e["usdc"] > 0 else -min(sh, math.ceil(-e["usdc"] / px - 1e-9))
                 sh += n
                 w.writerow({"t": dt.datetime.fromtimestamp(e["ts"], dt.timezone.utc).isoformat(), "tx": e["key"], "tipo": "aporte" if n > 0 else "retirada",
