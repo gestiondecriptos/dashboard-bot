@@ -131,3 +131,13 @@ signal_date,rule,side,desc,status,cond_met,fired,dist_pct,detail,decision,reason
 2026-12-09,S3_MVRV,SELL,"MVRV > 2,4",no cumplida,False,False,61.66,MVRV 0.9200855824067171 (>2.4),,,,336,0.0,,,0.02,mainnet,False
 2026-12-09,S4_EMA200W,SELL,precio > 2 × EMA-200W,no cumplida,False,False,63.6,cierre 50430.0 vs 2.0×EMA-200W 138560,,,,336,0.0,,,0.02,mainnet,False
 2026-12-09,S5_MACD,SELL,"se corta una racha de 5 histogramas MACD (12,26,9) ascendentes y precio ≥ EMA-200W",no cumplida,False,False,,histograma MACD -338.88 (racha de 5 ascendentes cortada: no),,,,0,0.0,,,0.0,mainnet,False
+2026-12-10,B1_RSI+FNG,BUY,RSI < 30 y Fear & Greed < 20,vigilar,False,False,0.54,RSI 30.162540771338897 (<30) · F&G 5.0 (<20),,,,24,0.0,2026-12-09 23:59:59,47214.99999999999,0.0,mainnet,False
+2026-12-10,B2_RSI,BUY,RSI < 30,vigilar,False,False,0.54,"RSI 30.162540771338897 (<30, sin B1)",,,,24,0.0,,,0.0,mainnet,False
+2026-12-10,B3_MVRV,BUY,"MVRV < 1,1",activada,True,True,-10.74,MVRV 0.9818856668981362 (<1.1),blocked,"cooldown (última 2026-12-04, faltan ~3.0 d)",58.5,240,3.0,2026-12-04 23:59:59,51119.0,0.0,mainnet,False
+2026-12-10,B4_EMA200W,BUY,precio < EMA-200W,activada,True,True,-32.35,cierre 46866.6 vs EMA-200W 69279.91910230242,blocked,"cooldown (última 2026-12-08, faltan ~7.0 d)",45.0,240,7.0,2026-12-08 23:59:59,46808.0,0.0,mainnet,False
+2026-12-10,B5_SIN_COMPRAS,BUY,(desactivada) ≥ 30 días sin operar y caída diaria ≥ 2 %,no cumplida,False,False,96.67,1.0 d sin operar (≥30) · ret1d -7.05 % (≤-2%),,,,0,0.0,,,0.0,mainnet,False
+2026-12-10,B6_CAIDA_ULT_COMPRA,BUY,≥ 20 días sin operar y precio ≥ 10 % por debajo de la última compra,no cumplida,False,False,95.0,"1.0 d sin operar (≥20) · cierre 46866.6 vs umbral 42,471",,,,0,0.0,,,0.0,mainnet,False
+2026-12-10,S1_FNG,SELL,Fear & Greed > 80,no cumplida,False,False,93.75,F&G 5.0 (>80),,,,24,0.0,,,0.02,mainnet,False
+2026-12-10,S3_MVRV,SELL,"MVRV > 2,4",no cumplida,False,False,59.09,MVRV 0.9818856668981362 (>2.4),,,,336,0.0,,,0.02,mainnet,False
+2026-12-10,S4_EMA200W,SELL,precio > 2 × EMA-200W,no cumplida,False,False,66.18,cierre 46866.6 vs 2.0×EMA-200W 138560,,,,336,0.0,,,0.02,mainnet,False
+2026-12-10,S5_MACD,SELL,"se corta una racha de 5 histogramas MACD (12,26,9) ascendentes y precio ≥ EMA-200W",no cumplida,False,False,,histograma MACD -243.96 (racha de 5 ascendentes cortada: no),,,,0,0.0,,,0.0,mainnet,False
