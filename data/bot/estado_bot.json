@@ -4,31 +4,31 @@
  "base": "UBTC",
  "start_date": "2026-11-26",
  "last_cycle": {
-  "signal_date": "2026-12-10",
-  "run_utc": "2026-12-11T01:46:37+00:00",
-  "cron_delay_min": 99.6,
+  "signal_date": "2026-12-11",
+  "run_utc": "2026-12-12T01:44:00+00:00",
+  "cron_delay_min": 97.0,
   "n_orders": 2,
   "decisions": {
    "blocked": 2
   },
   "dry": false,
   "warnings": [
-   "MVRV del 2026-12-09: CoinMetrics aún no publica el del 2026-12-10; B3/S3 usan el último dato disponible"
+   "MVRV del 2026-12-10: CoinMetrics aún no publica el del 2026-12-11; B3/S3 usan el último dato disponible"
   ],
   "ok": true
  },
  "balances": {
   "usdc_free": 42.56577696,
   "base_free": 0.0,
-  "mid": 47076.5
+  "mid": 47391.0
  },
- "days_since_trade": 1.0,
+ "days_since_trade": 2.0,
  "last_trade_utc": "2026-12-09 23:59:59",
  "last_buy_px_src": 47190.050200803205,
  "open_orders": 0,
  "indicators": {
   "RSI-14": {
-   "valor": 30.162540771338897,
+   "valor": 30.327965801431404,
    "estado": "Vigilar",
    "reglas": "B1,B2"
   },
@@ -38,19 +38,19 @@
    "reglas": "B1,S1"
   },
   "MVRV": {
-   "valor": 0.9818856668981362,
+   "valor": 0.9161951397485064,
    "estado": "Compra",
    "reglas": "B3,S3"
   },
   "Cierre / EMA-200W": {
-   "valor": 0.6764817368044885,
+   "valor": 0.6774358372257432,
    "estado": "Compra",
    "reglas": "B4,S4"
   }
  },
  "last_error": null,
  "schema": 1,
- "updated_utc": "2026-12-11T21:42:46+00:00",
- "last_fills_check_utc": "2026-12-11T21:42:46+00:00",
+ "updated_utc": "2026-12-12T01:44:00+00:00",
+ "last_fills_check_utc": "2026-12-11T23:39:47+00:00",
  "last_fills_new": 0
 }
