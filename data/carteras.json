@@ -1,12 +1,12 @@
 {
- "t": "2026-12-15T08:52:05+00:00",
+ "t": "2026-12-15T09:04:37+00:00",
  "carteras": {
   "W2 Arbitrum": {
-   "usdc": 1.58,
+   "usdc": 75.98,
    "btc": 0.0,
    "colateral": 0.0,
    "deuda": 0.0,
-   "neto": 1.58
+   "neto": 75.98
   },
   "W3 Arbitrum": {
    "usdc": 0.0,
@@ -18,9 +18,9 @@
   "W3 Hyperliquid": {
    "usdc": 1.81,
    "btc": 0.0,
-   "colateral": 634.67,
+   "colateral": 635.37,
    "deuda": 266.3,
-   "neto": 370.18
+   "neto": 370.87
   },
   "W4 Bitcoin": null
  },
