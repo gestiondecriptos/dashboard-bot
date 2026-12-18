@@ -4,54 +4,52 @@
  "base": "UBTC",
  "start_date": "2026-11-26",
  "last_cycle": {
-  "signal_date": "2026-12-16",
-  "run_utc": "2026-12-17T06:02:41+00:00",
-  "cron_delay_min": 355.7,
-  "n_orders": 3,
+  "signal_date": "2026-12-17",
+  "run_utc": "2026-12-18T05:33:37+00:00",
+  "cron_delay_min": 326.6,
+  "n_orders": 2,
   "decisions": {
-   "resting": 1,
-   "blocked": 2
+   "blocked": 1,
+   "resting": 1
   },
   "dry": false,
-  "warnings": [
-   "El precio actual de Hyperliquid (45,032.5) se ha movido +2.36 % desde el cierre (43,995.0)"
-  ],
+  "warnings": [],
   "ok": true
  },
  "balances": {
-  "usdc_free": 3.6976301799999973,
+  "usdc_free": 44.30665017999999,
   "base_free": 0.0,
-  "mid": 45032.5
+  "mid": 44709.0
  },
- "days_since_trade": 0.0,
+ "days_since_trade": 1.0,
  "last_trade_utc": "2026-12-16 23:59:59",
  "last_buy_px_src": 44088.4328262018,
  "open_orders": 1,
  "indicators": {
   "RSI-14": {
-   "valor": 27.318998479073073,
-   "estado": "Compra",
+   "valor": 30.112058208713904,
+   "estado": "Vigilar",
    "reglas": "B1,B2"
   },
   "Fear & Greed": {
-   "valor": 6.0,
+   "valor": 8.0,
    "estado": "Compra",
    "reglas": "B1,S1"
   },
   "MVRV": {
-   "valor": 0.8736976597356647,
+   "valor": 0.901258394746407,
    "estado": "Compra",
    "reglas": "B3,S3"
   },
   "Cierre / EMA-200W": {
-   "valor": 0.6368117069603252,
+   "valor": 0.6483053844965478,
    "estado": "Compra",
    "reglas": "B4,S4"
   }
  },
  "last_error": null,
  "schema": 1,
- "updated_utc": "2026-12-17T23:51:47+00:00",
- "last_fills_check_utc": "2026-12-17T23:51:47+00:00",
+ "updated_utc": "2026-12-18T05:52:58+00:00",
+ "last_fills_check_utc": "2026-12-18T05:52:58+00:00",
  "last_fills_new": 0
 }
